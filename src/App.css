@@ -1,0 +1,48 @@
+.pagePage {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.homeHome {
+    border: 2px solid black;
+    margin-right: 10px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    transition: 0.5s;
+    background-color: blue;
+    color: red;
+}
+
+.homeHome:hover {
+    transform: scale(1.5);
+}
+
+.aboutAbout {
+    border: 2px solid black;
+    border-radius: 15px;
+    margin-right: 10px;
+    margin-bottom: 25px;
+    transition: 0.5s;
+    background-color: blue;
+    color: red;
+
+}
+
+.aboutAbout:hover {
+    transform: scale(1.5);
+}
+
+.contactsContacts {
+    border: 2px solid black;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    transition: 0.5s;
+    background-color: blue;
+    color: red;
+
+}
+
+.contactsContacts:hover {
+    transform: scale(1.5);
+}

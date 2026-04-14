@@ -1,0 +1,18 @@
+.textAbout{
+border: 2px solid black;
+border-radius: 15px;
+text-align: center;
+}
+
+.textHome{
+border: 2px solid black;
+border-radius: 15px;
+text-align: center;
+}
+
+.textContacts{
+    border-radius: 15px;
+border: 2px solid black;
+text-align: center;
+
+}
